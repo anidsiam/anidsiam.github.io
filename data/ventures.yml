@@ -1,0 +1,44 @@
+# Ventures & Projects displayed on the landing page right below the hero.
+# Set `featured: true` for your primary full-width spotlight card (with optional client logos).
+# Add future launches (SaaS, Fashion E-Commerce, etc.) with `featured: false` — they will
+# automatically arrange into a compact 2-column grid right below the featured card.
+
+items:
+  - name: "AI and ML Network"
+    badge: "AI Training Data, Model Evaluation & Annotation"
+    url: "https://aiandml.net"
+    cta: "Visit aiandml.net"
+    logo: "/img/ventures/aiandml-logo.svg"
+    featured: true
+    lead: "Need AI training data or model evaluation?"
+    summary: "We deliver Model-Ready Data for Computer Vision, AI and ML, plus model evaluation, testing, and human feedback training via"
+    clients_label: "Clients worldwide"
+    clients:
+      - name: "Ladle Labs"
+        region: "Singapore"
+        logo: "/img/ventures/ladle-labs.png"
+        url: "https://ladlelabs.co/"
+      - name: "Fastview360"
+        region: "UK"
+        logo: "/img/ventures/fastview360.webp"
+        url: "https://fastview360.co.uk/"
+      - name: "Morph by Odyssey Labs"
+        region: "USA"
+        logo: "/img/ventures/morph.png"
+        url: "https://morph.odysseylabs.com/"
+
+  # --- Ready-to-use templates for future launches (uncomment when live) ---
+  #
+  # - name: "Blast Post"
+  #   badge: "SaaS"
+  #   url: "https://your-saas-domain.com"
+  #   logo: "/img/ventures/blastpost.png"
+  #   featured: false
+  #   summary: "Social media scheduling and cross-posting platform for creators and small teams."
+  #
+  # - name: "Your Fashion Brand"
+  #   badge: "E-Commerce"
+  #   url: "https://your-store-domain.com"
+  #   logo: "/img/ventures/fashion-logo.png"
+  #   featured: false
+  #   summary: "Short one-line description of your fashion store."

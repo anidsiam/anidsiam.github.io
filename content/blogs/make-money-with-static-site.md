@@ -13,21 +13,21 @@ aliases = ["/cheap-website-hosting", "/free-static-hosting-guide"]
 
 # SEO and Social Media
 [params]
-  featured_image = "/images/cheap-website-hosting-2026.jpg"
-  images = ["/images/cheap-website-hosting-2026.jpg"]
+  featured_image = "/images/site-cover.png"
+  images = ["/images/site-cover.png"]
   
 # Open Graph / Facebook
 [params.social]
   og_title = "Build a Website for $10.88/Year: Free Hosting + Custom Domain Guide 2026"
-  og_description = "Complete guide to building a professional website with free static site hosting (Netlify, GitHub Pages), Hugo SSG, and cheap domain registration. Perfect for blogs, portfolios, and monetization."
+  og_description = "Complete guide to building a professional website with free static site hosting (Netlify, GitHub Pages, Cloudflare), Hugo SSG, and cheap domain registration. Perfect for blogs, portfolios, and monetization."
   og_type = "article"
-  og_image = "/images/cheap-website-hosting-2026.jpg"
+  og_image = "/images/site-cover.png"
   
 # Twitter Card
   twitter_card = "summary_large_image"
   twitter_title = "Website for $10.88/Year: Free Hosting + Domain Tutorial"
   twitter_description = "Build professional websites with free static site hosting, Hugo, and cheap domains. Monetize with AdSense and affiliates."
-  twitter_image = "/images/cheap-website-hosting-2026.jpg"
+  twitter_image = "/images/site-cover.png"
 
 # Article Specific
 [params.article]
@@ -42,33 +42,33 @@ aliases = ["/cheap-website-hosting", "/free-static-hosting-guide"]
   type = "Article"
   headline = "Build a Website for Only $10.88 a Year: Free Static Site Hosting"
   datePublished = "2026-01-12"
-  dateModified = "2026-01-12"
+  dateModified = "2026-11-26"
   articleSection = "Web Development Tutorials"
-  wordCount = "3800"
+  wordCount = "4100"
 +++
 
-If you are someone who wants to make your personal website or Blog website, how to make money with static website, how to to get monetization in static website, add affiliate links, put sponsors and how to make money with static website, You can make it easily with all free and great resources, the only cost is to register a custom domain name. Of course there are some limitations: your site would not be a dynamic site, it will be a static site, So if it's not a big or commercial need or SaaS then you can get an easy and secure site after reading this article. There are two ways to do that one is writing manual HTML and CSS code another is using SSG (static site generator).
+If you are someone who wants to make your personal website or blog website, learn how to make money with a static website, how to get monetization in a static website, add affiliate links, and put sponsors, you can make it easily with all free and great resources — the only cost is registering a custom domain name. Of course there are some limitations: your site will not be a dynamic site, it will be a static site. So if it's not a big commercial web app or SaaS then you can get an easy and secure site after reading this article. There are two ways to do that: one is writing manual HTML and CSS code, another is using an SSG (static site generator).
 
 ## Prerequisite 
-In both ways you need little knowledge about HTML, CSS and Markdown (.md) file format, knowledge about IDE (Integrated Development Environment) Code editor like VS Code or Cursor. And to handle directory or folders, files, and version controllers (Git) and Code Drive in cloud like Gitlab or Github to deploy in the free hosting provider and maintain the version. If you want to go with an SSG (static site generator) like Hugo, Jekyll or Astro they have so many built in themes already all you need to so is Installing an SSG in your desktop and select a theme from your SSG's themes showcase which one looks perfect for the kind of site you are willing to make. These SSG can be used on Windows, MacOS, and Linux desktop. These are repository based and easy to use with CLI (Commend line interface).
+In both ways you need a little knowledge about HTML, CSS and Markdown (.md) file format, and a code editor / IDE (Integrated Development Environment) like VS Code, Cursor, or Google Antigravity. You also need to handle directories or folders, files, version control (Git), and cloud code hosting like GitHub or GitLab to deploy on a free hosting provider and maintain versions. If you want to go with an SSG (static site generator) like Hugo, Jekyll or Astro they have so many built in themes already — all you need to do is install an SSG on your desktop and select a theme from the SSG's themes showcase that looks right for the kind of site you want to make. These SSGs can be used on Windows, macOS, and Linux desktops. They are repository based and easy to use with a CLI (Command line interface).
 
-## Making custom coded site even if you are beginner
+## Making a custom coded site even if you are a beginner
 
-Another way is writing HTML and CSS code manually. If you can write that is very good. You can use AI tools like Claude or Copilot. Claude or Copilot write your HTML and CSS code for your Static website you can customize then, You just need to prompt smartly.You can use any LLM models for that but I found Claude is better for coding related stuff. They will give you the code and you need to copy and paste in the Visual Studio Code to test how they look by using localhost. You can also prompt, generate and fix code inside VS Code or Cursor by expanding direct chatting options by selecting file, you can also select the LLM model you like there.
+Another way is writing HTML and CSS code manually. If you can write it yourself that is very good. Today you can also use AI coding tools and agents like **Claude Code**, **Google Antigravity**, **Cursor**, or **GitHub Copilot** right inside your editor or terminal. You don't even have to copy and paste back and forth from a browser anymore — these agents can generate, edit, and fix HTML/CSS/Hugo files directly in your project folder while you preview live on `localhost`. You can use any frontier LLM model (Claude, Gemini, ChatGPT) for that — pick whichever works best for you, and always read what it writes so you actually learn as you build.
 
 ## The Technical Foundation: Static Site Architecture
 
-The shift to static sites is driven by the realization that dynamic systems, which render pages on-the-fly using a server-side database, are inherently slower and more vulnerable to attack. A static site consists of pre-rendered HTML, CSS, and JavaScript files served directly to the user. This architecture eliminates the database attack vector entirely and allows for near-instantaneous page loads.   
+The shift to static sites is driven by the realization that dynamic systems, which render pages on-the-fly using a server-side database, are inherently slower and more vulnerable to attack. A static site consists of pre-rendered HTML, CSS, and JavaScript files served directly to the user. This architecture eliminates the database attack vector entirely and allows for near-instantaneous page loads.
 
 ### Static Site Generators
 
-Static Site Generators (SSGs) such as Hugo, Jekyll, and Astro have become the industry standard for high-performance publishing. Hugo, built in the Go language, is recognized as the fastest framework in its class, capable of building thousands of pages in milliseconds. Jekyll, conversely, remains a popular choice for documentation and simple portfolios due to its native integration with GitHub Pages. But if you want to make a blog to monetize ad-sense, sponsor as it will grow Hugo is suggested. 
+Static Site Generators (SSGs) such as Hugo, Jekyll, and Astro have become the industry standard for high-performance publishing. Hugo, built in the Go language, is recognized as the fastest framework in its class, capable of building thousands of pages in milliseconds. Jekyll, conversely, remains a popular choice for documentation and simple portfolios due to its native integration with GitHub Pages. Astro is also great if you want modern JavaScript components with fast static output. But if you want to make a blog to monetize with AdSense or sponsors as it grows, Hugo is strongly suggested. 
 
 The architectural choice between manual HTML/CSS/JS and an SSG depends on the project's scale. Manual coding offers total control but becomes unmanageable as the content grows. SSGs utilize Markdown (.md) for content, separating the data from the presentation layer through templates and layouts.
 
 ## Hugo Static Site Generator: The Fastest Way to Build Websites
 
-Now suppose you want to go with Hugo. Because its most popular and powerful. The first step is to install Hugo on your desktop. Do it from (https://gohugo.io/installation/). Then use commend line to Create your site Directory/Folder:
+Now suppose you want to go with Hugo, because it's super fast and powerful. The first step is to install Hugo on your desktop from (https://gohugo.io/installation/). Then use the command line to create your site directory/folder:
 
 ```bash
 hugo new site my-awesome-site
@@ -110,7 +110,7 @@ After installation, it is recommended to restart your terminal and verify the in
 
 ### Choosing and Installing Hugo Themes (PaperMod Tutorial)
 
-Now pick a theme from Hugo themes showcase (https://themes.gohugo.io/). Let's say you picked PaperMod theme which is clean and perfect for blogs. You can choose others available theme from theme section and will get install documentation there. Install PaperMod as a Git sub-module:
+Now pick a theme from Hugo themes showcase (https://themes.gohugo.io/). Let's say you picked PaperMod theme which is clean and perfect for blogs. You can choose other available themes from the theme section and get install documentation there. Install PaperMod as a Git submodule:
 
 ```bash
 git submodule add --depth=1 https://github.com/adityatelange/hugo-PaperMod.git themes/PaperMod
@@ -130,7 +130,7 @@ theme = 'PaperMod'
 Create your first blog post using this command:
 
 ```bash
-hugo new posts/my-first-post.md
+hugo new content posts/my-first-post.md
 ```
 
 This will create a markdown file in the `content/posts` folder. Open it and start writing your content. The file will look something like this at the top:
@@ -138,7 +138,7 @@ This will create a markdown file in the `content/posts` folder. Open it and star
 ```markdown
 +++
 title = "My First Post"
-date = "2025-01-15T10:00:00Z"
+date = "2026-01-15T10:00:00Z"
 draft = true
 +++
 
@@ -165,12 +165,12 @@ This creates a `public` folder with all your static files ready to deploy.
 
 ## Free Static Site Hosting Options: Netlify vs GitHub Pages vs Cloudflare vs Vercel
 
-There are multiple free hosting options and all of them are great. I recommend to use Netlify. Its widely recognize best options and no restriction for ad sense, affiliate marketing and sponsored content.
+There are multiple free hosting options and all of them are great. I recommend using Netlify or Cloudflare. They are widely recognized as the best options with no restriction on AdSense, affiliate marketing, and sponsored content.
 
 Here is how to use them:
 ### GitHub Pages: Free Website Hosting Tutorial
 
-Push your code to GitHub repository then go to repository Settings > Pages > Select branch (usually main) > Save. Your site will be live at `username.github.io/repository-name`. For custom domain add a CNAME file in your repository or configure it in GitHub Pages settings.
+Push your code to a GitHub repository, then go to repository Settings > Pages. If you are deploying plain HTML/CSS files, select your branch (usually `main`) and click Save. If you are using **Hugo**, set Source to **GitHub Actions** and use Hugo's official GitHub Actions workflow so GitHub automatically runs `hugo` and publishes your built `public/` folder on every push. Your site will be live at `username.github.io/repository-name` (or `username.github.io`). For a custom domain, configure it in GitHub Pages settings (or add a `CNAME` file).
 
 Basic GitHub commands to push your code:
 
@@ -201,9 +201,9 @@ This is super easy. Go to Netlify (https://www.netlify.com/) and sign up with yo
 
 Search on YouTube: "Hugo Netlify deployment tutorial" or "Netlify free hosting 2026"
 
-### Cloudflare Pages: Fast CDN Hosting for Static Sites
+### Cloudflare Pages and Cloudflare Workers Static Assets: Fast CDN Hosting
 
-Similar to Netlify. Go to Cloudflare Pages (https://pages.cloudflare.com/) > Sign up > Create a project > Connect your GitHub > Select repository > Configure build (Build command: `hugo`, Output directory: `public`) > Deploy. Cloudflare is known for its fast CDN and great performance.
+Similar to Netlify. You can deploy free via **Cloudflare Workers Static Assets** (Cloudflare's newer recommended standard for static sites in 2026, deployed cleanly with Wrangler or GitHub Actions) or **Cloudflare Pages** (https://pages.cloudflare.com/) by connecting your GitHub repo and setting Build command: `hugo`, Output directory: `public`. Cloudflare is known for its super fast global CDN, unlimited bandwidth on static assets, and great performance.
 
 ### Vercel Free Hosting:
 
@@ -218,25 +218,26 @@ Best for Next.js and React Projects Vercel is also super good option for free ho
 [Please note Vercel free version is not recommended if your goal is monetization, affiliate and other way of making money as it is strict to commercial use]
 ## Cheapest Domain Registration: Where to Buy Domains in 2026
 
-Now the only cost part. You need a domain name to make your site look professional. I found Dynadot (https://www.dynadot.com/), Spaceship (https://www.spaceship.com) and Cloudflare (https://www.cloudflare.com/) offer great deals. A `.com` domain costs around 10-11 dollars per year. 
+Now the only cost part. You need a domain name to make your site look professional. I found Dynadot (https://www.dynadot.com/), Spaceship (https://www.spaceship.com) and Cloudflare (https://www.cloudflare.com/) offer great deals. A `.com` domain costs around $10 to $12 per year (registry fees nudge prices up slightly over time). 
 
-The reason I select Spaceship, Dynadot and Cloudflare is they charge the same amount for renew every year as registration cost. Specially, Spaceship cost only $9.88 which is cheapest among the market for a .com domain and it's also true for other TLD's. 
+The reason I select Spaceship, Dynadot and Cloudflare is they keep renewal pricing fair and close to registration cost instead of jumping to $20+ on year two. In late 2026, Spaceship is around **$9.98/year** (plus the $0.20 ICANN fee), Cloudflare Registrar is at-cost around **$11.17/year**, and Dynadot is around **$11.62/year** for a `.com` domain. *(Tip: if you are a university student, you can even get a free 1-year `.me`, `.dev`, or `.tech` domain via the [GitHub Student Developer Pack](/blogs/microsoft-google-student-discount-github-copilot-google-ai-pro/).)*
 
 ### Dynadot: Best Value Domain with Free Email Hosting
 
-I recommend Dynadot, It will cost you only $10.88 every year with no increase and best part is you will get free hosting for your custom email under your domain with 1GB storage and Free hosting for one page static website with your domain. As long as you keep your domain with them and renew every year these email and website hosting is free forever, this kind of lucrative and great. Which other provider don't provide. 
+I recommend Dynadot — renewals stay transparent around $10.88–$11.62/year depending on registry updates, and the best part is you get free email hosting under your custom domain plus a free one-page website builder. As long as you keep your domain with them and renew every year, this email and basic hosting stays included, which most other registrars charge extra for. 
 
-You can use your custom email through Thunderbird and its includes one email address and email forwarding with gmail and outlook, which you can leverage for this purpose. And at least one custom email like (contact@yourdomain.com) for a website is absolute need. You can use it without extra hosting cost with Dynadot.
+You can access your custom email through webmail or email clients like Thunderbird, and it includes email forwarding with Gmail and Outlook. Having at least one custom email like `contact@yourdomain.com` for a website is really important for credibility.
 
 ### Cloudflare Domain with Email Routing
 
-You can also choose Cloudflare, its also a good option. But Cloudflare don't offer email hosting like Dynadot instead they offer email routing service which can received email to your gmail or outlook email but it's not good to send email from your custom address. 
-### Spaceship
-For spaceship they have dedicated email hosting service called space mail which is paid you can buy it as bundle with domain or hosting. But for this blog our goal is to Keep the cost maximum 11 a year. So, the solution is if you buy your domain from Spaceship you will use Zoho mail free version. It will allow to use Custom mail with their free forever plan. Its encrypted and secure. You need to use Zoho main app available in app store, play store and in desktop app.You can opt for the free custom email address plan, which includes 5GB for each user and email hosting for a single domain.    
+You can also choose Cloudflare, it's also a great at-cost option. Note that Cloudflare doesn't offer full mailbox hosting like Dynadot — instead they offer free Email Routing which forwards incoming mail to your Gmail or Outlook inbox, though sending replies from your custom address takes extra setup.
+
+### Spaceship + Zoho Mail Forever Free
+For Spaceship they have a dedicated email hosting service called Spacemail which is paid, and you can buy it as a bundle with your domain. But for this guide our goal is keeping total cost around $10–$12 a year. So the solution is if you buy your domain from Spaceship, pair it with **Zoho Mail's Forever Free plan**. It supports up to 5 users with 5 GB storage per user on a single custom domain, completely ad-free and secure. Note that Zoho's free tier is accessed via **Zoho Mail webmail and the Zoho Mail mobile app** (IMAP/POP3 desktop clients require a paid plan).
 
 ### DNS Configuration for Custom Domain
 
-After buying domain you need to configure DNS settings. If you're using Cloudflare Pages they will guide you to change name servers. For Netlify or GitHub Pages you need to add A records or CNAME records. Check your provider's documentation for exact steps. If you stuck there are many tutorials for each or ask Claude.
+After buying your domain you need to configure DNS settings. If you're using Cloudflare they will guide you to change nameservers. For Netlify or GitHub Pages you need to add A records or CNAME records. Check your provider's documentation for exact steps. If you get stuck there are many tutorials for each or ask an AI coding assistant like Claude or Gemini.
 ## Manual HTML, CSS Website Building (No Framework Needed)
 
 If you want to code everything yourself that's totally fine and you'll learn a lot. Create an `index.html` file and write your HTML structure. Use CSS for styling. Keep your files organized in folders like `css/`, `js/`, `images/`. In this way you will learn by doing a very fundamental knowledge, which will give you a new path do anything you want further.
@@ -263,21 +264,21 @@ Basic structure example:
         </section>
     </main>
     <footer>
-        <p>&copy; 2025 Your Name</p>
+        <p>&copy; 2026 Your Name</p>
     </footer>
 </body>
 </html>
 ```
 
-You can deploy this exact same way to GitHub Pages, Netlify or Cloudflare. Just push your files to a repository and connect it to your hosting provider. Use LLM, YouTube for live guide or other available tools available to help you to make manually custom coded site and ensure you are doing and leaning at the same time not just copy and paste. If you know any Programming language like Java Script you can use Vercel's free hosting to make your site more functional.
-**But remember vercel and github page is not good if you want monetization, affiliation and sponsored content in your site.**
+You can deploy this exact same way to GitHub Pages, Netlify or Cloudflare. Just push your files to a repository and connect it to your hosting provider. Use an LLM, YouTube for live guides or other tools to help you make a custom coded site and ensure you are doing and learning at the same time, not just copy and paste. If you know a programming language like JavaScript you can use Vercel's free hosting to make your site more functional.
+**But remember Vercel's free Hobby tier restricts commercial use, and GitHub Pages is best suited for personal/project sites rather than commercial storefronts — so Netlify and Cloudflare are safer choices if your main goal is heavy monetization, affiliate marketing, and sponsored content.**
 ## Static Site Deployment (SSG Deployment) 
 
 ### How to make a website with Hugo Blowfish theme
 
-**If you want to make a great static website with Hugo than this video is for you:**
+**If you want to make a great static website with Hugo then this video is for you:**
 
-Tools use: Hugo, and its Blowfish theme, Git and Github. You can deploy and host it on Github page, Netlify or Cloudflare page. 
+Tools used: Hugo, and its Blowfish theme, Git and GitHub. You can deploy and host it on GitHub Pages, Netlify or Cloudflare. 
 
 **Building a static website in Markdown with Hugo**
 
@@ -340,16 +341,17 @@ Basic meta tags example:
 
 Most Hugo and Jekyll themes already include these in their templates. You just need to configure them in your config file.
 
-### Free SEO Tools for Blog Optimization
+### Free SEO and AI Search (GEO) Tools for Blog Optimization
 
-Although SEO is going to dead but still we need to care about for our blogs as of 2026. SEMRUSH and Ahref is still best option as SEO tools to analysis, research and management your SEO, But these are paid tools, although SEMRUSH have limited excess to keyword research everyday. I'm talking about a website that cost you only $10.88 for domain renew rest of all are free, reliable and good. So, use all the good things you are getting free.
-## Free keyword analysis tool
+Although traditional search is changing fast with AI answers in 2026, SEO (and now GEO — optimizing so AI search engines like ChatGPT, Gemini, and Perplexity cite your articles) still matters a lot for blogs. Semrush and Ahrefs are still the best SEO tools to analyze, research and manage your SEO, though they are paid tools (Semrush gives limited free keyword lookups daily). I'm talking about a website that costs you only ~$10–$12/year for domain renewal and the rest is free, reliable and good. So use all the good things you get for free — and consider adding a simple `llms.txt` file in your `static/` folder to help AI engines index your best articles cleanly.
 
-**Google Keyword Planner** (Best for Paid keyword search), **SEMRUSH** (Advance SEM tool, 10 free search per day) **UberSuggest extension** (Limited free search per day), **KW finder** (Limited free search per day). These are great free tools to find keywords which have lower search difficulty. This is all you need to start writing your content later you can use other advance tools. Title, heading, subheadings, are is still most important for every article or blog post. Use your targeted keyword wisely there. You can use Gemini, Chatgpt and Claude also as your Keyword research. For example you are writing article about "Using Linux in mobile phone" you can prompt like that "I'm writing an article about using Linux in mobile phone. Do a deep research for me and in a table give me five top keyword mentioning search volume, search difficulty and top competitor article link for your suggested keyword".
+## Free keyword analysis tools
+
+**Google Keyword Planner** (Best for free keyword search), **Semrush** (Advanced SEO tool with limited free searches per day), **Ubersuggest extension** (Limited free searches per day), **KWFinder** (Limited free searches per day). These are great free tools to find keywords which have lower search difficulty. This is all you need to start writing your content, and later you can use more advanced tools. Title, headings, and subheadings are still most important for every article or blog post. Use your targeted keyword wisely there. You can also use Gemini, ChatGPT and Claude for keyword and topic research. For example if you are writing an article about "Using Linux on a mobile phone" you can prompt like: "I'm writing an article about using Linux on a mobile phone. Do deep research for me and in a table give me five top keywords mentioning search intent, difficulty, and top competitor articles".
 
 ---
 
-If you choose Hugo your custom head html, schema markup, .yml and every .md file need to be customized as SEO friendly. If you ask LLM like Claude they will help you. And for tracking Google analytics and Google search console are good enough, both are free forever. 
+If you choose Hugo, your custom head HTML, schema markup, `config.yml` and every `.md` file need to be configured to be SEO friendly. If you ask an AI coding agent like Claude Code or Gemini/Antigravity they will help you set it up cleanly. And for tracking, Google Analytics and Google Search Console are good enough, both free forever. 
 ### Google Search Console and Analytics Setup
 
 **Google Analytics (Free):** https://analytics.google.com/
@@ -379,28 +381,28 @@ Add your AdSense script to `layouts/partials/head.html` or your theme's header f
 Affiliate links are perfect for static sites. You can add affiliate links to your blog posts manually. Popular affiliate programs:
 
 - **Amazon Associates:** Link to Amazon products
-- **ShareASale:** Thousands of merchants
+- **Awin (absorbed ShareASale):** Thousands of merchants (note: ShareASale officially shut down in October 2025 and merged into Awin)
 - **CJ Affiliate:** Big brands and high commissions
-- **Impact:** Premium affiliate network, and so on
+- **Impact:** Modern affiliate and partner network, and so on
 
-Your affiliate platform may depend on your website and blogs type. Just write valuable content and adjust your strategy to include your affiliate links naturally to the content.
+Your affiliate platform may depend on your website and blog type. Just write valuable content and adjust your strategy to include your affiliate links naturally in the content.
 
 ### Sponsored Content and Brand Partnerships
 
 As your blog grows brands will pay you to write about their products. Reach out to companies in your niche or join platforms like:
 
-- **GRIN:** Influencer marketing platform
-- **AspireIQ:** Connect with brands
-- **Collabor8:** Find sponsorship deals
+- **GRIN:** Creator and influencer marketing platform
+- **Aspire (formerly AspireIQ):** Connect with brands
+- **Passionfroot / Direct Outreach:** Great for newsletter and tech blog sponsorships
 
-Find your what platform is mostly suitable to you
+Find what platform is most suitable for you.
 
 ### Digital Product Sales on Static Sites
 
 Sell ebooks, courses, or templates. Use services like:
 
 - **Gumroad:** Sell digital products easily
-- **Lemon Squeezy:** Modern payment platform
+- **Polar.sh:** Developer-friendly Merchant of Record (popular replacement since Lemon Squeezy moved into Stripe Managed Payments)
 - **Payhip:** Sell downloads and memberships
 
 Add buy buttons to your static site pages.
@@ -423,28 +425,28 @@ Free hosting + $10.88 domain = Total cost. Compare that to $5-50/month for tradi
 
 ## Take Action: Build Your First Static Website Today
 
-Start small, learn as you go, and don't be afraid to break things. That's how you learn. The community around these tools is amazing and helpful. If you get stuck search for your error Someone has probably faced the same issue and solved it already. Search on Google or ask LLM.
+Start small, learn as you go, and don't be afraid to break things. That's how you learn. The community around these tools is amazing and helpful. If you get stuck, search for your error — someone has probably faced the same issue and solved it already. Search on Google or ask an LLM.
 
-Now go build something awesome. At least a blog and try rank in google search.
+Now go build something awesome. At least a blog and try to rank in Google Search and AI Search.
 ### Your Step-by-Step Action Plan
 
 1. **Choose your path:** Hugo SSG or manual HTML/CSS
-2. **Install tools:** Git, VS Code, Hugo (if using SSG)
+2. **Install tools:** Git, VS Code (or Cursor / Google Antigravity), Hugo (if using SSG)
 3. **Create your site:** Follow tutorials above
 4. **Pick a theme:** Browse Hugo themes or design your own
 5. **Write content:** Create 5-10 blog posts or pages
-6. **Buy domain:** Get a .com from Dynadot or Spaceship
-7. **Deploy free:** Push to Netlify, GitHub Pages, or Cloudflare
+6. **Buy domain:** Get a .com from Spaceship, Cloudflare, or Dynadot
+7. **Deploy free:** Push to Netlify, Cloudflare, or GitHub Pages
 8. **Configure DNS:** Point your domain to hosting
 9. **Set up SEO:** Add meta tags, submit to Google Search Console
 10. **Monetize:** Apply for AdSense, add affiliate links
 
-Start building today if you put enough effort, you'll have a professional website live within a weekend!
+Start building today — if you put enough effort, you'll have a professional website live within a weekend!
 
 ---
 
-(**N.B.** I'm not promoting any LLM here, I'm just mentioning those I found good. Use what you find working better for yourself, LLM like Claude can help you in every step above I mentioned. Use them, take help from YouTube tutorials, Reddit Community, others content through Google search)
+(**N.B.** I'm not promoting any LLM here, I'm just mentioning those I found good. Use what you find working better for yourself — AI coding agents like Claude Code, Google Antigravity, or Gemini can help you in every step above I mentioned. Use them, take help from YouTube tutorials, Reddit communities, and other content through Google search.)
 
 ---
 
-*Last Updated: January 12, 2026 | Reading Time: 18 minutes | Share this guide if it helped you build your website!*
+*Last Updated: November 26, 2026 | Reading Time: 18 minutes | Share this guide if it helped you build your website!*

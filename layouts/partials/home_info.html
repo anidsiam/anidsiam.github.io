@@ -1,0 +1,96 @@
+{{- with site.Params.homeInfoParams }}
+<article class="first-entry home-info">
+    <header class="entry-header">
+        <h1>{{ .Title | markdownify }}</h1>
+    </header>
+    <div class="entry-content">
+        {{ .Content | markdownify }}
+    </div>
+    <footer class="entry-footer">
+        {{ partial "social_icons.html" (dict "align" site.Params.homeInfoParams.AlignSocialIconsTo) }}
+    </footer>
+</article>
+{{- end -}}
+
+{{- $ventures := hugo.Data.ventures.items -}}
+{{- if $ventures }}
+{{- $featured := where $ventures "featured" true -}}
+{{- $secondary := where $ventures "featured" "!=" true -}}
+<section class="home-ventures" aria-label="Agency and Projects">
+    {{- range $featured }}
+    {{- $item := . -}}
+    <div class="venture-card venture-card--featured">
+        <div class="venture-card__top">
+            <a class="venture-brand" href="{{ .url }}" target="_blank" rel="noopener noreferrer">
+                {{- with .logo }}
+                <img class="venture-brand__logo" src="{{ . }}" alt="{{ $item.name }} logo" width="36" height="36" loading="eager" decoding="async">
+                {{- end }}
+                <span class="venture-brand__meta">
+                    <span class="venture-brand__name">{{ .name }}</span>
+                    {{- with .badge }}
+                    <span class="venture-badge">{{ . }}</span>
+                    {{- end }}
+                </span>
+            </a>
+            <a class="venture-cta" href="{{ .url }}" target="_blank" rel="noopener noreferrer">
+                <span>{{ .cta | default "Visit" }}</span>
+                <svg class="venture-cta__icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M4.5 11.5L11.5 4.5M6 4.5h5.5V10"/>
+                </svg>
+            </a>
+        </div>
+
+        <p class="venture-card__pitch">
+            {{- with .lead }}<strong>{{ . }}</strong> {{ end -}}
+            {{ .summary }} <a class="venture-inline-link" href="{{ .url }}" target="_blank" rel="noopener noreferrer">{{ .name }}</a>.
+        </p>
+
+        {{- with .clients }}
+        <div class="venture-clients">
+            <span class="venture-clients__label">{{ $item.clients_label | default "Worked with" }}</span>
+            <div class="venture-clients__list">
+                {{- range . }}
+                {{- $client := . -}}
+                <a class="venture-client-pill" href="{{ .url }}" target="_blank" rel="noopener noreferrer" title="{{ .name }}">
+                    {{- with .logo }}
+                    <span class="venture-client-pill__mark">
+                        <img src="{{ . }}" alt="{{ $client.name }} logo" width="18" height="18" loading="lazy" decoding="async">
+                    </span>
+                    {{- end }}
+                    <span class="venture-client-pill__name">{{ .name }}</span>
+                    {{- with .region }}
+                    <span class="venture-client-pill__region">{{ . }}</span>
+                    {{- end }}
+                </a>
+                {{- end }}
+            </div>
+        </div>
+        {{- end }}
+    </div>
+    {{- end }}
+
+    {{- if $secondary }}
+    <div class="venture-grid">
+        {{- range $secondary }}
+        {{- $item := . -}}
+        <a class="venture-card venture-card--compact" href="{{ .url }}" target="_blank" rel="noopener noreferrer">
+            <div class="venture-compact__head">
+                <div class="venture-compact__title">
+                    {{- with .logo }}
+                    <img class="venture-compact__logo" src="{{ . }}" alt="{{ $item.name }} logo" width="24" height="24" loading="lazy" decoding="async">
+                    {{- end }}
+                    <span class="venture-brand__name">{{ .name }}</span>
+                </div>
+                {{- with .badge }}
+                <span class="venture-badge venture-badge--muted">{{ . }}</span>
+                {{- end }}
+            </div>
+            {{- with .summary }}
+            <p class="venture-compact__summary">{{ . }}</p>
+            {{- end }}
+        </a>
+        {{- end }}
+    </div>
+    {{- end }}
+</section>
+{{- end -}}

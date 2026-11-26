@@ -45,7 +45,7 @@ ShowShareButtons = true
   type = "Article"
   headline = "How to Secure Your VPS or Cloud VM in 2026: Why Tailscale + Cloudflare Tunnel Is the New Standard"
   datePublished = "2026-10-27"
-  dateModified = "2026-10-27"
+  dateModified = "2026-11-26"
   articleSection = "Security"
   wordCount = "1500"
 +++
@@ -101,7 +101,7 @@ Tailscale builds a private encrypted mesh network (called a "tailnet") between y
 
 The setup is: install Tailscale on the server, run `tailscale up` and authenticate, confirm you can SSH over the Tailscale IP, then remove port 22 from all public inbound rules. From that point, SSH is only reachable by devices already authenticated to your tailnet.
 
-Tailscale also supports **ACLs (Access Control Lists)** in its admin panel, so you can restrict which users or devices can reach which servers — useful if you are working in a team.
+Tailscale also supports **ACLs (Access Control Lists)** in its admin panel, so you can restrict which users or devices can reach which servers — useful if you are working in a team. You can also enable **Tailscale SSH** to authenticate SSH sessions directly through your Tailscale identity without managing separate SSH keys.
 
 ### How Cloudflare Tunnel Works for Web Traffic
 
@@ -111,7 +111,7 @@ Key advantages:
 
 - Ports 80 and 443 can stay closed on the server's public firewall
 - The application can bind to `localhost` only — it never needs to be reachable from outside directly
-- Cloudflare's WAF (Web Application Firewall), DDoS protection, and bot management protect the public endpoint — available on the free plan
+- Cloudflare's unmetered basic DDoS protection, free WAF custom rules, and Bot Fight Mode protect the public endpoint right on the free plan
 - The server's public IP is no longer the ingress point for web traffic
 
 Because the server initiates connections outward, an attacker scanning the public IP finds no open ports to target for the web application.
@@ -149,12 +149,11 @@ In all cases the server still requires **outbound** internet access so that `tai
 2. **Authenticate** the server to your tailnet via the URL printed in the terminal
 3. **Install Tailscale on your personal devices** (laptop, workstation) and join the same tailnet
 4. **Confirm SSH works** over the Tailscale IP (`ssh user@100.x.x.x`) before closing any ports
-5. **Install cloudflared** on the server and authenticate: `cloudflared tunnel login`
-6. **Create a tunnel** and route a hostname to your local application: `cloudflared tunnel route dns <tunnel-name> yourdomain.com`
-7. **Configure the tunnel** to forward traffic from the hostname to `http://localhost:<port>`
-8. **Test** that the public hostname resolves and the application is reachable through Cloudflare
-9. **Close public inbound ports** (22, 80, 443) in the provider firewall or security group
-10. **Verify** that direct access to the public IP no longer works for SSH or HTTP
+5. **Create a Cloudflare Tunnel** — either from the Cloudflare Zero Trust dashboard (recommended in 2026, which gives you a single install token for `cloudflared`), or via CLI (`cloudflared tunnel login`, then `cloudflared tunnel create <tunnel-name>`, then `cloudflared tunnel route dns <tunnel-name> yourdomain.com`)
+6. **Configure the tunnel** to forward traffic from your public hostname to `http://localhost:<port>`
+7. **Test** that the public hostname resolves and the application is reachable through Cloudflare
+8. **Close public inbound ports** (22, 80, 443) in the provider firewall or security group
+9. **Verify** that direct access to the public IP no longer works for SSH or HTTP
 
 > **Important:** Always keep a recovery path — Azure Serial Console, EC2 SSM Session Manager, provider VNC/KVM — until you have confirmed the new access methods are reliable. Locking yourself out of a production server without a fallback is a real risk.
 
@@ -194,4 +193,4 @@ The internet is more aggressive than it was. Your infrastructure should reflect 
 
 ---
 
-*Last Updated: October 27, 2026 | If this helped you, consider sharing it with someone running an unprotected VPS.*
+*Last Updated: November 26, 2026 | If this helped you, consider sharing it with someone running an unprotected VPS.*

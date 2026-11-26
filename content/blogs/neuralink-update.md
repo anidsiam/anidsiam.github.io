@@ -8,6 +8,7 @@ categories: ["Technology", "BCI", "Brain Computer Interface", "Health"]
 
 keywords: ["neuralink als speech", "neuralink voice trial", "kenneth shock neuralink", "brain implant restores speech", "als patient speaks with mind", "n1 implant speech restoration"]
 focus_keyword: "neuralink voice trial als patient speech"
+author: "@anidsiam"
 ---
 
 Imagine losing your voice bit by bit because of a tough disease like ALS. Simple chats with family become exhausting. Shopping or calling a friend? Forget it. That's what happened to Kenneth Shock. But now, thanks to Neuralink's VOICE trial, he's talking again – straight from his thoughts.
@@ -42,7 +43,7 @@ This isn't just one man's story. It's a big step for anyone living with locked-i
 
 Kenneth is showing the world what speech restoration looks like. The implant bypasses damaged nerves and gives control back. Families can talk without screens or delays. Daily life gets easier – shopping, laughing, sharing stories.
 
-Neuralink notes the N1 is still investigational. It's not FDA approved for everyone yet, and results vary. But early trials like this build the path forward. The company already plans high-volume production of these implants later in 2026, with more automated surgeries.
+Neuralink notes the N1 is still investigational. It's not FDA approved for commercial use yet, and results vary. But early trials like this build the path forward. Across its clinical trials globally, Neuralink has expanded to 21 participants in 2026 while working toward higher-volume production and more automated surgeries.
 
 ## What’s Next for Brain Implants and Speech in ALS Patients
 

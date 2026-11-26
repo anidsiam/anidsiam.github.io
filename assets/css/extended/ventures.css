@@ -1,0 +1,296 @@
+/* Compact Hero + Ventures Spotlight on Landing Page */
+
+.first-entry.home-info {
+    min-height: auto;
+    margin: 18px 0 22px 0;
+}
+
+.home-ventures {
+    margin: 0 0 calc(var(--gap) * 1.45) 0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.venture-card {
+    background: var(--entry);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    transition: border-color 0.18s ease, box-shadow 0.18s ease, transform 0.15s ease;
+}
+
+.venture-card--featured {
+    padding: 18px 20px 15px 20px;
+}
+
+.venture-card--featured:hover {
+    border-color: var(--tertiary);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.04);
+}
+
+[data-theme="dark"] .venture-card--featured:hover {
+    box-shadow: 0 6px 22px rgba(0, 0, 0, 0.28);
+}
+
+.venture-card__top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.venture-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 11px;
+    text-decoration: none;
+    color: var(--primary);
+}
+
+.venture-brand__logo {
+    width: 36px;
+    height: 36px;
+    border-radius: 9px;
+    flex-shrink: 0;
+    object-fit: contain;
+    display: block;
+}
+
+[data-theme="dark"] .venture-brand__logo {
+    box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.14);
+}
+
+.venture-brand__meta {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.venture-brand__name {
+    font-size: 15.5px;
+    font-weight: 700;
+    line-height: 1.25;
+    color: var(--primary);
+    letter-spacing: -0.01em;
+}
+
+.venture-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 2px 8px;
+    font-size: 11px;
+    font-weight: 500;
+    line-height: 1.4;
+    color: var(--secondary);
+    background: var(--code-bg);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+}
+
+.venture-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 6px 12px;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.3;
+    border-radius: 6px;
+    background: var(--primary);
+    color: var(--theme);
+    text-decoration: none;
+    white-space: nowrap;
+    transition: opacity 0.15s ease, transform 0.12s ease;
+}
+
+.venture-cta:hover {
+    opacity: 0.88;
+}
+
+.venture-cta:active {
+    transform: scale(0.97);
+}
+
+.venture-cta__icon {
+    width: 13px;
+    height: 13px;
+    flex-shrink: 0;
+}
+
+.venture-card__pitch {
+    margin: 12px 0 0 0;
+    font-size: 14.5px;
+    line-height: 1.55;
+    color: var(--secondary);
+}
+
+.venture-card__pitch strong {
+    color: var(--primary);
+    font-weight: 600;
+}
+
+.venture-inline-link {
+    color: var(--primary);
+    font-weight: 600;
+    white-space: nowrap;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    text-decoration-color: var(--tertiary);
+    transition: text-decoration-color 0.15s ease;
+}
+
+.venture-inline-link:hover {
+    text-decoration-color: var(--primary);
+}
+
+.venture-clients {
+    margin-top: 13px;
+    padding-top: 11px;
+    border-top: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.venture-clients__label {
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--secondary);
+    white-space: nowrap;
+}
+
+.venture-clients__list {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    flex-wrap: wrap;
+}
+
+.venture-client-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 3px 9px 3px 4px;
+    border-radius: 999px;
+    background: var(--code-bg);
+    border: 1px solid var(--border);
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--content);
+    text-decoration: none;
+    transition: border-color 0.15s ease, transform 0.12s ease;
+}
+
+.venture-client-pill:hover {
+    border-color: var(--secondary);
+    transform: translateY(-1px);
+}
+
+.venture-client-pill__mark {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: #f4f4f5;
+    padding: 2px;
+    flex-shrink: 0;
+    overflow: hidden;
+}
+
+.venture-client-pill__mark img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+.venture-client-pill__name {
+    line-height: 1.2;
+}
+
+.venture-client-pill__region {
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    color: var(--secondary);
+    padding-left: 5px;
+    border-left: 1px solid var(--border);
+    line-height: 1.1;
+}
+
+/* Future projects 2-column compact grid (auto-activates when non-featured items are added in data/ventures.yml) */
+.venture-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.venture-card--compact {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 14px 16px;
+    text-decoration: none;
+    color: inherit;
+}
+
+.venture-card--compact:hover {
+    border-color: var(--tertiary);
+    transform: translateY(-1px);
+}
+
+.venture-compact__head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.venture-compact__title {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    min-width: 0;
+}
+
+.venture-compact__logo {
+    width: 22px;
+    height: 22px;
+    border-radius: 5px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.venture-compact__summary {
+    margin: 0;
+    font-size: 13px;
+    line-height: 1.45;
+    color: var(--secondary);
+}
+
+@media (max-width: 560px) {
+    .venture-card--featured {
+        padding: 15px 15px 13px 15px;
+    }
+
+    .venture-card__top {
+        align-items: flex-start;
+    }
+
+    .venture-cta {
+        width: 100%;
+        justify-content: center;
+        padding: 7px 12px;
+    }
+
+    .venture-grid {
+        grid-template-columns: 1fr;
+    }
+}

@@ -54,7 +54,7 @@ ShowShareButtons = true
 
 ---
 
-You will forget to be wrong one day, but will regret for the past wrong you have done, now you know what big mistake you have done and the difference between what to do and whats not. Those are the most dangerous feeling I ever deal with. It's so hard to bear these guilty memories and feelings. Its like the line of "Waiting For the End" when Emily is singing with the misery around her eyes on stage.
+You will forget to be wrong one day, but will regret for the past wrong you have done, now you know what big mistake you have done and the difference between what to do and what's not. Those are the most dangerous feelings I ever deal with. It's so hard to bear these guilty memories and feelings. It's like the line of "Waiting For the End" when Emily is singing with the misery around her eyes on stage.
 
 > Sitting in an empty room  
 > Trying to forget the past  

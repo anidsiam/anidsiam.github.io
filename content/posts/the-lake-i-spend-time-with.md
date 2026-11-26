@@ -69,7 +69,7 @@ My past is not as buoyant as the water of this lake.
 
 There is nothing in my life that makes me stand as proud as these benevolent plants.
 
-My life is just full of mistakes and mistakes which separate me from others like mentally unbalanced person.
+My life is just full of mistakes and mistakes which separate me from others like a mentally unbalanced person.
 
 There is no joy in my life that is so terrifying as the long nights in Iceland.
 

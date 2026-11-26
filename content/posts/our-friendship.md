@@ -54,9 +54,9 @@ ShowShareButtons = true
 
 ---
 
-We belong a sweet story of friendship. There was no confusion, no hesitation or any repeat question in our relationship. Which build our relation on the pillar of believe.
+We belong to a sweet story of friendship. There was no confusion, no hesitation or any repeat question in our relationship. Which built our relation on the pillar of belief.
 
-We have some great moments where we lived that time. There is no commitment, there's no responsibility, no doubt, no anxiety at all. We just lived in our own freedom, great understanding, unreasonable communication, different thinkings about each other. Imagine a friendship like this even at 2023, that was amazing with unstoppable feelings. When I am thinking about our undecided feelings, I just feel there is nothing special in my life without it. I can live only with think of it.
+We have some great moments where we lived that time. There is no commitment, there's no responsibility, no doubt, no anxiety at all. We just lived in our own freedom, great understanding, unreasonable communication, different thinking about each other. Imagine a friendship like this even at 2023, that was amazing with unstoppable feelings. When I am thinking about our undecided feelings, I just feel there is nothing special in my life without it. I can live only with thinking of it.
 
 If distance is most authentic destination, we will succeed.
 
@@ -64,9 +64,9 @@ If friendship is most authentic relation, we will succeed.
 
 If trying to make a relation better than friendship is a great sin, we will succeed.
 
-But if breaking friendship is another great sin, only when we will failure.
+But if breaking friendship is another great sin, only then we will fail.
 
-Be proud we are friend of each other.
+Be proud we are friends of each other.
 
 ---
 
