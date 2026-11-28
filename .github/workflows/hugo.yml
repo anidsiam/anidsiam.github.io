@@ -1,4 +1,4 @@
-name: Deploy Hugo site to GitHub Pages
+name: Redirect GitHub Pages to anidsiam.pages.dev
 
 on:
   push:
@@ -36,13 +36,111 @@ jobs:
           hugo-version: "0.165.0"
           extended: true
 
-      - name: Build
+      - name: Build site to discover all routes and aliases
         run: hugo --gc
+
+      - name: Generate per-page redirect stubs for GitHub Pages
+        run: |
+          python3 - <<'PY'
+          import html
+          import json
+          import pathlib
+          import re
+          import shutil
+
+          TARGET = "https://anidsiam.pages.dev"
+          GSC_TOKEN = "k8k8MFD4AaYmBc1aed-KpKtD_5D4iKjs0evTOJ7d9os"
+
+          src_root = pathlib.Path("public")
+          out_root = pathlib.Path("gh-pages-redirect")
+          if out_root.exists():
+              shutil.rmtree(out_root)
+          out_root.mkdir(parents=True)
+
+          refresh_re = re.compile(r'http-equiv="refresh"[^>]*content="0;\s*url=([^"]+)"', re.IGNORECASE)
+
+          def make_redirect_html(dest: str) -> str:
+              esc = html.escape(dest, quote=True)
+              js_dest = json.dumps(dest)
+              return (
+                  "<!DOCTYPE html>\n"
+                  "<html lang=\"en\">\n"
+                  "<head>\n"
+                  "  <meta charset=\"utf-8\">\n"
+                  f"  <meta name=\"google-site-verification\" content=\"{GSC_TOKEN}\">\n"
+                  f"  <title>Redirecting to {esc}</title>\n"
+                  f"  <link rel=\"canonical\" href=\"{esc}\">\n"
+                  f"  <meta http-equiv=\"refresh\" content=\"0; url={esc}\">\n"
+                  f"  <script>window.location.replace({js_dest} + window.location.search + window.location.hash);</script>\n"
+                  "</head>\n"
+                  "<body>\n"
+                  f"  <p>This site has moved to <a href=\"{esc}\">{esc}</a>.</p>\n"
+                  "</body>\n"
+                  "</html>\n"
+              )
+
+          count = 0
+          for html_file in sorted(src_root.rglob("*.html")):
+              rel = html_file.relative_to(src_root)
+              if rel.as_posix() == "404.html":
+                  continue
+
+              content = html_file.read_text(encoding="utf-8", errors="ignore")
+              match = refresh_re.search(content)
+              if match and match.group(1).startswith(TARGET):
+                  # Preserve direct 1-hop Hugo alias target
+                  dest = html.unescape(match.group(1))
+              else:
+                  posix = rel.as_posix()
+                  if posix == "index.html":
+                      clean_path = "/"
+                  elif posix.endswith("/index.html"):
+                      clean_path = "/" + posix[: -len("index.html")]
+                  else:
+                      clean_path = "/" + posix
+                  dest = TARGET + clean_path
+
+              out_file = out_root / rel
+              out_file.parent.mkdir(parents=True, exist_ok=True)
+              out_file.write_text(make_redirect_html(dest), encoding="utf-8")
+              count += 1
+
+          # Copy RSS feeds so existing feed readers receive new anidsiam.pages.dev links
+          for rss_file in src_root.rglob("index.xml"):
+              rel = rss_file.relative_to(src_root)
+              out_file = out_root / rel
+              out_file.parent.mkdir(parents=True, exist_ok=True)
+              shutil.copy2(rss_file, out_file)
+
+          # Catch-all 404.html for any unlisted or previously deleted paths
+          (out_root / "404.html").write_text(
+              "<!DOCTYPE html>\n"
+              "<html lang=\"en\">\n"
+              "<head>\n"
+              "  <meta charset=\"utf-8\">\n"
+              f"  <meta name=\"google-site-verification\" content=\"{GSC_TOKEN}\">\n"
+              f"  <title>Redirecting to {TARGET}/</title>\n"
+              f"  <script>window.location.replace({json.dumps(TARGET)} + window.location.pathname + window.location.search + window.location.hash);</script>\n"
+              f"  <noscript><meta http-equiv=\"refresh\" content=\"0; url={TARGET}/\"></noscript>\n"
+              "</head>\n"
+              "<body>\n"
+              f"  <p>This site has moved to <a href=\"{TARGET}/\">{TARGET}/</a>.</p>\n"
+              "</body>\n"
+              "</html>\n",
+              encoding="utf-8",
+          )
+
+          # Allow crawlers so Googlebot can read all redirects
+          (out_root / "robots.txt").write_text("User-agent: *\nAllow: /\n", encoding="utf-8")
+          (out_root / ".nojekyll").write_text("", encoding="utf-8")
+
+          print(f"Generated {count} redirect pages + 404.html + robots.txt")
+          PY
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: ./public
+          path: ./gh-pages-redirect
 
   deploy:
     environment:
