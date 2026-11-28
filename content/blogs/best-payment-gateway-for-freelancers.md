@@ -398,8 +398,8 @@ Search YouTube, Reddit and Google for: "WorldFirst World Account review" or "Ele
 
 ## Related Articles You Should Read
 
-- [Building a Website for Only $10.88 a Year](https://anidsiam.github.io/blogs/website-cost-10-dollars-year-free-hosting/)
-- [Why You Should Become an Indie Hacker in 2026](https://anidsiam.github.io/blogs/why-become-indie-hacker-2026/)
+- [Building a Website for Only $10.88 a Year](/blogs/website-cost-10-dollars-year-free-hosting/)
+- [Why You Should Become an Indie Hacker in 2026](/blogs/why-become-indie-hacker-2026/)
 
 ---
 
