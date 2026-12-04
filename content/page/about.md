@@ -32,6 +32,6 @@ I believe in:
 Want to collaborate, have questions, or just say hi?
 - Email: [anidsiam@hotmail.com](mailto:anidsiam@hotmail.com)
 - GitHub: [https://github.com/anidsiam](https://github.com/anidsiam)
-- X/Twitter: [https://x.com/onidulsiyam](https://x.com/onidulsiyam)
+- X/Twitter: [https://x.com/anidsiam](https://x.com/anidsiam)
 
 Thanks for visiting here!
