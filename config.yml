@@ -124,7 +124,7 @@ params:
     - /images/site-cover.png
 
   homeInfoParams:
-    title: "Hello. @anidsiam here."
+    title: "Hello, @anidsiam here!"
     content: "I'm an Indie founder and builder, Shipping B2B data SaaS and model-ready AI training datasets for teams worldwide. Focused on AI/SI & ML, Computer vision, Robotics, Analytical stuff, Financial markets analytics, etc. Write about frontier tech like quantum computing, BCI, Neuromorphic computing and more. Explore my startups below, Read [Blogs](/blogs/) and [Posts](/posts/) here. Get in touch!"
 
   # SEO Settings
