@@ -5,11 +5,33 @@
     margin: 18px 0 22px 0;
 }
 
+.home-info .entry-content a {
+    color: var(--primary);
+    font-weight: 500;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    text-decoration-color: var(--tertiary);
+    transition: text-decoration-color 0.15s ease;
+}
+
+.home-info .entry-content a:hover {
+    text-decoration-color: var(--primary);
+}
+
 .home-ventures {
     margin: 0 0 calc(var(--gap) * 1.45) 0;
     display: flex;
     flex-direction: column;
     gap: 12px;
+}
+
+.home-ventures__heading {
+    margin: 0 0 2px 2px;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--secondary);
 }
 
 .venture-card {
@@ -189,6 +211,10 @@
 .venture-client-pill:hover {
     border-color: var(--secondary);
     transform: translateY(-1px);
+}
+
+.venture-client-pill--text {
+    padding: 3px 10px;
 }
 
 .venture-client-pill__mark {

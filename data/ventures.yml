@@ -4,6 +4,26 @@
 # automatically arrange into a compact 2-column grid right below the featured card.
 
 items:
+  - name: "ADVDelta"
+    badge: "SaaS · SEC Form ADV Change Intelligence"
+    url: "https://advdelta.com"
+    cta: "Visit advdelta.com"
+    logo: "/img/ventures/advdelta-logo.svg"
+    featured: true
+    lead: "Tracking SEC-registered investment advisers?"
+    summary: "Daily deterministic SEC Form ADV diffs across 24,000+ RIAs and ERAs — catching new APPROVED-120 launches, Item 5.F RAUM jumps, headcount shifts, and firm exits via"
+    highlights_label: "Explore live"
+    highlights:
+      - name: "Weekly Moves"
+        meta: "Daily SEC Diffs"
+        url: "https://advdelta.com/moves"
+      - name: "CRD Lookup"
+        meta: "24,000+ Firms"
+        url: "https://advdelta.com/lookup"
+      - name: "1-Year Pass"
+        meta: "$199/yr"
+        url: "https://advdelta.com/pricing"
+
   - name: "AI and ML Network"
     badge: "AI Training Data, Model Evaluation & Annotation"
     url: "https://aiandml.net"

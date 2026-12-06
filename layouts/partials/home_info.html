@@ -16,7 +16,8 @@
 {{- if $ventures }}
 {{- $featured := where $ventures "featured" true -}}
 {{- $secondary := where $ventures "featured" "!=" true -}}
-<section class="home-ventures" aria-label="Agency and Projects">
+<section class="home-ventures" aria-label="Startups and Ventures">
+    <h2 class="home-ventures__heading">Startups</h2>
     {{- range $featured }}
     {{- $item := . -}}
     <div class="venture-card venture-card--featured">
@@ -45,20 +46,21 @@
             {{ .summary }} <a class="venture-inline-link" href="{{ .url }}" target="_blank" rel="noopener noreferrer">{{ .name }}</a>.
         </p>
 
-        {{- with .clients }}
+        {{- $pills := .clients | default .highlights -}}
+        {{- with $pills }}
         <div class="venture-clients">
-            <span class="venture-clients__label">{{ $item.clients_label | default "Worked with" }}</span>
+            <span class="venture-clients__label">{{ $item.clients_label | default $item.highlights_label | default "Worked with" }}</span>
             <div class="venture-clients__list">
                 {{- range . }}
-                {{- $client := . -}}
-                <a class="venture-client-pill" href="{{ .url }}" target="_blank" rel="noopener noreferrer" title="{{ .name }}">
+                {{- $pill := . -}}
+                <a class="venture-client-pill{{ if not .logo }} venture-client-pill--text{{ end }}" href="{{ .url }}" target="_blank" rel="noopener noreferrer" title="{{ .name }}">
                     {{- with .logo }}
                     <span class="venture-client-pill__mark">
-                        <img src="{{ . }}" alt="{{ $client.name }} logo" width="18" height="18" loading="lazy" decoding="async">
+                        <img src="{{ . }}" alt="{{ $pill.name }} logo" width="18" height="18" loading="lazy" decoding="async">
                     </span>
                     {{- end }}
                     <span class="venture-client-pill__name">{{ .name }}</span>
-                    {{- with .region }}
+                    {{- with (.region | default .meta) }}
                     <span class="venture-client-pill__region">{{ . }}</span>
                     {{- end }}
                 </a>

@@ -20,6 +20,7 @@ I believe in:
 
 ### Currently Working On:
 
+- ADVDelta (SaaS): https://advdelta.com
 - AI and ML Network: https://aiandml.net
 
 ### Currently Learning:

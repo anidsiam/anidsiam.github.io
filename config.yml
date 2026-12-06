@@ -37,7 +37,7 @@ outputs:
 params:
   env: production
   title: Anid Siam
-  description: "Explore Technology Trends, Software and Coding, Robotics, AI and ML, Quantum Computing, Computer Vision, Brain-Computer Interface, Neuromorphic Computing, etc."
+  description: "Onidul Islam Siyam — Indie founder of ADVDelta and AI and ML Network. Building B2B data SaaS, AI training datasets, and writing about AI, software, and frontier tech."
   keywords:
     - onidul islam siyam
     - anid siam
@@ -124,8 +124,8 @@ params:
     - /images/site-cover.png
 
   homeInfoParams:
-    title: "Hello, this is Onidul Islam Siyam!"
-    content: "I like to train data for Computer Vision, AI and ML. The blog section is about the world of Technology, Dev, AI and ML, Robotics, Code & Software, Quantum Computing, Computer Vision, Brain-Computer Interface, Neuromorphic Computing and more. Get in touch!"
+    title: "Hello. @anidsiam here."
+    content: "I'm an Indie founder and builder, Shipping B2B data SaaS and model-ready AI training datasets for teams worldwide. Focused on AI/SI & ML, Computer vision, Robotics, Analytical stuff, Financial markets analytics, etc. Write about frontier tech like quantum computing, BCI, Neuromorphic computing and more. Explore my startups below, Read [Blogs](/blogs/) and [Posts](/posts/) here. Get in touch!"
 
   # SEO Settings
   ShowReadingTime: true
