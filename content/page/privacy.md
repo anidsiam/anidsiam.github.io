@@ -2,7 +2,7 @@
 date = '2025-12-23T10:32:53+06:00'
 draft = false
 title = 'Privacy'
-description = 'Privacy Policy for anidsiam.pages.dev — how your data is collected, used, and protected when you visit this website.'
+description = 'Privacy Policy for anidsiam.pages.dev: how your data is collected, used, and protected when you visit this website.'
 url = '/privacy/'
 ShowToc = true
 +++

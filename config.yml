@@ -37,7 +37,7 @@ outputs:
 params:
   env: production
   title: Anid Siam
-  description: "Onidul Islam Siyam — Indie founder of ADVDelta and AI and ML Network. Building B2B data SaaS, AI training datasets, and writing about AI, software, and frontier tech."
+  description: "Onidul Islam Siyam, indie founder of ADVDelta and AI and ML Network. Building B2B data SaaS, AI training datasets, and writing about AI, software, and frontier tech."
   keywords:
     - onidul islam siyam
     - anid siam

@@ -2,7 +2,7 @@
 date = '2025-12-23T10:27:06+06:00'
 draft = false
 title = 'About'
-description = 'Learn about Onidul Islam Siyam — developer, tech enthusiast, AI data trainer, and blogger writing about technology, AI and ML, quantum computing, and brain-computer interfaces.'
+description = 'Learn about Onidul Islam Siyam: developer, tech enthusiast, AI data trainer, and blogger writing about technology, AI and ML, quantum computing, and brain-computer interfaces.'
 url = '/about/'
 ShowToc = false
 +++
