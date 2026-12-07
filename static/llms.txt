@@ -8,8 +8,16 @@
 - Website: https://anidsiam.pages.dev/
 - Topics: Technology, AI & ML, Quantum Computing, Brain-Computer Interface, Programming, Indie Hacking, Security, Web Development, Finance
 
+## Startups & Ventures
+
+- [ADVDelta](https://advdelta.com): B2B SaaS providing deterministic daily SEC Form ADV change intelligence across 24,171 active RIAs and ERAs ($199/yr Founder Pass or $39/mo Pro).
+- [AI and ML Network](https://aiandml.net): Model-ready AI training data, computer vision annotation, and model evaluation for AI teams worldwide.
+
 ## Blog Posts
 
+- [How to Track Newly Registered RIAs and SEC Form ADV Changes: APPROVED-120, Form ADV-W, and Item 5.F RAUM Signals](https://anidsiam.pages.dev/blogs/track-sec-form-adv-changes-new-rias-approved-120-adv-w-raum/): Practitioner playbook for monitoring APPROVED-120 registrations (Rule 203A-2(c)), Form ADV-W withdrawals, $100M/$1B Item 5.F RAUM crossings, HQ moves, and Item 11 disclosures.
+- [How to Download, Parse, and Diff SEC Form ADV XML Data in Python (Complete IAPD Compilation Guide)](https://anidsiam.pages.dev/blogs/download-parse-diff-sec-form-adv-xml-python-guide/): Complete Python streaming parser and SQLite diffing guide for official SEC IAPD IA_FIRM_SEC_Feed XML compilation files, including the 60-day registration guard and 500%+ typo filter.
+- [RIA Database Pricing and Alternatives in 2026: Free SEC IAPD vs Enterprise Platforms vs Daily Form ADV Diffs](https://anidsiam.pages.dev/blogs/ria-database-pricing-alternatives-sec-form-adv-2026/): Honest 2026 comparison of free SEC IAPD data, $5,000 to $20,000+/yr enterprise RIA platforms (AdvizorPro, FINTRX, Discovery Data, Dakota), and $199/yr ADVDelta daily Form ADV diffs.
 - [Thank You Microsoft and Google: Free GitHub Copilot and 76% Off Google AI Pro for Students](https://anidsiam.pages.dev/blogs/microsoft-google-student-discount-github-copilot-google-ai-pro/): Complete guide to free GitHub Copilot, 76% off Google AI Pro for 4 years, all benefits, and how to claim.
 - [How to Secure Your VPS or Cloud VM in 2026: Why Tailscale + Cloudflare Tunnel Is the New Standard](https://anidsiam.pages.dev/blogs/secure-vps-tailscale-cloudflare-tunnel-2026/): Why open ports on VPS/cloud VMs are risky against AI-powered attacks and how Tailscale + Cloudflare Tunnel create a safer zero-trust architecture.
 - [Neuralink VOICE Trial: ALS Patient Speaks Again with Brain Implant](https://anidsiam.pages.dev/blogs/neuralink-update/): Neuralink's VOICE clinical trial helps ALS patient Kenneth Shock turn thoughts into spoken words using the N1 brain implant.
