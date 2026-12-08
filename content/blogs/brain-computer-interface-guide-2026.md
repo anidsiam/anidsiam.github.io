@@ -9,7 +9,7 @@ categories = ["Technology", "Neuroscience", "Medical Technology", "Future Tech"]
 keywords = ["brain computer interface", "BCI technology 2026", "Neuralink brain chip", "how BCI works", "invasive vs non-invasive BCI", "brain implant surgery", "Synchron BCI", "Blackrock Neurotech", "neural interface device", "EEG headset consumer", "BCI applications", "paralysis treatment BCI", "ALS communication device", "restore vision blind", "brain to computer", "mind control technology"]
 author = "@anidsiam"
 series = ["Future Technology"]
-aliases = ["/bci-technology-guide", "/neuralink-brain-chip-explained"]
+aliases = ["/blogs/brain-computer-interface-complete-guide-2026", "/bci-technology-guide", "/neuralink-brain-chip-explained"]
 
 # SEO and Social Media
 [params]
